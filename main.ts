@@ -1,0 +1,1 @@
+g = require('node:fs'),a=g.readdirSync('/input')[0],g.writeFileSync('/output/'+a.replace(/in$/,'out'),g.readFileSync('/input/'+a, 'utf8').replace(/.*\n/,'').replace(/(.)\1*/g,a=>a.length+a[0]))
